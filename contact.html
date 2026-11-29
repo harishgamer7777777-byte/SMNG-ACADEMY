@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us | SMNG Academy</title>
+
+<meta name="description" content="Contact SMNG Academy in Karaikudi. Connect with us through WhatsApp, email or visit our academy.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+.contact-hero {
+    text-align: center;
+    padding: 85px 20px;
+    background: linear-gradient(135deg, #eff8ee, #ffffff);
+}
+
+.contact-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 5vw, 57px);
+    margin-bottom: 18px;
+}
+
+.contact-hero h1 span {
+    color: #258653;
+}
+
+.contact-hero p {
+    color: #718077;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+.contact-container {
+    max-width: 1100px;
+    padding: 80px 25px;
+    margin: auto;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.contact-card {
+    padding: 35px 22px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e7eee8;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px rgba(26,79,49,.05);
+    transition: .3s;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(26,79,49,.1);
+}
+
+.contact-icon {
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 28px;
+    background: #e9f5ec;
+}
+
+.contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #145b39;
+    margin-bottom: 12px;
+}
+
+.contact-card p {
+    color: #718077;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+    overflow-wrap: anywhere;
+}
+
+.contact-action {
+    display: inline-block;
+    background: #258653;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.contact-action:hover {
+    background: #145b39;
+    transform: translateY(-2px);
+}
+
+.whatsapp-card .contact-icon {
+    background: #e4f8e9;
+}
+
+.whatsapp-card .contact-action {
+    background: #159b50;
+}
+
+.address-section {
+    padding: 75px 8%;
+    background: #faf9f3;
+    text-align: center;
+}
+
+.address-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.address-section p {
+    max-width: 600px;
+    margin: auto;
+    color: #718077;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.map-container {
+    max-width: 1050px;
+    margin: 35px auto 0;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 5px solid white;
+    box-shadow: 0 12px 35px rgba(26,79,49,.1);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 380px;
+    border: 0;
+    display: block;
+}
+
+.contact-bottom {
+    text-align: center;
+    padding: 75px 20px;
+    background: white;
+}
+
+.contact-bottom h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contact-bottom p {
+    color: #718077;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+@media(max-width:750px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        padding: 55px 7%;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+
+    .address-section {
+        padding: 60px 7%;
+    }
+
+    .address-section h2 {
+        font-size: 30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<header class="navbar">
+
+    <a href="index.html" class="brand">
+        <span>🌳</span>
+        <span>SMNG <strong>ACADEMY</strong></span>
+    </a>
+
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="founder.html">Founder</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#location">Location</a>
+        <a href="contact.html" class="nav-contact active">Contact Us ↗</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="contact-hero">
+
+    <div class="section-label">WE ARE HERE FOR YOU</div>
+
+    <h1>
+        Let's <span>Connect.</span>
+    </h1>
+
+    <p>
+        Have questions or want to know more about SMNG Academy?
+        We would love to hear from you.
+    </p>
+
+</section>
+
+
+<!-- CONTACT CARDS -->
+
+<section class="contact-container">
+
+    <div class="contact-grid">
+
+        <!-- WHATSAPP -->
+
+        <div class="contact-card whatsapp-card">
+
+            <div class="contact-icon">💬</div>
+
+            <h3>WhatsApp</h3>
+
+            <p>
+                Connect directly with SMNG Academy
+                through WhatsApp for further information.
+            </p>
+
+            <a
+            href="https://wa.me/?text=Hello%20SMNG%20Academy%2C%20I%20would%20like%20to%20know%20more%20about%20your%20academy."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-action">
+                Chat on WhatsApp ↗
+            </a>
+
+        </div>
+
+
+        <!-- EMAIL -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">✉️</div>
+
+            <h3>Email Us</h3>
+
+            <p>
+                Send your enquiries and messages
+                to our official academy email.
+            </p>
+
+            <a
+            href="mailto:smngacademyiok@gmail.com?subject=SMNG%20Academy%20Enquiry"
+            class="contact-action">
+                Send an Email ↗
+            </a>
+
+        </div>
+
+
+        <!-- LOCATION -->
+
+        <div class="contact-card">
+
+            <div class="contact-icon">📍</div>
+
+            <h3>Visit Us</h3>
+
+            <p>
+                87/3, Jeeva Nagar, Kalanivasal New Road,
+                Karaikudi, Tamil Nadu 630001.
+            </p>
+
+            <a
+            href="https://www.google.com/maps/search/?api=1&query=87%2F3%2C+Jeeva+Nagar%2C+Kalanivasal+New+Road%2C+Karaikudi%2C+Tamil+Nadu+630001"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-action">
+                Get Directions ↗
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- GOOGLE MAPS -->
+
+<section class="address-section">
+
+    <div class="section-label">OUR LOCATION</div>
+
+    <h2>Find SMNG Academy</h2>
+
+    <p>
+        87/3, Jeeva Nagar, Kalanivasal New Road,
+        Karaikudi, Tamil Nadu 630001, India
+    </p>
+
+    <div class="map-container">
+
+        <iframe
+        src="https://maps.google.com/maps?q=87%2F3%2C%20Jeeva%20Nagar%2C%20Kalanivasal%20New%20Road%2C%20Karaikudi%2C%20Tamil%20Nadu%20630001%2C%20India&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="SMNG Academy Location on Google Maps">
+        </iframe>
+
+    </div>
+
+</section>
+
+
+<!-- FINAL CONTACT -->
+
+<section class="contact-bottom">
+
+    <h2>We Look Forward to Hearing From You</h2>
+
+    <p>
+        Get in touch with SMNG Academy and discover more.
+    </p>
+
+    <a
+    href="mailto:smngacademyiok@gmail.com"
+    class="primary-btn">
+        Contact SMNG Academy →
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        SMNG <strong>ACADEMY</strong>
+        <p>Inspiration of Kids</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="founder.html">Founder</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="footer-contact">
+        <a href="mailto:smngacademyiok@gmail.com">
+            smngacademyiok@gmail.com
+        </a>
+    </div>
+
+    <div class="copyright">
+        © 2026 SMNG Academy. All Rights Reserved.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
